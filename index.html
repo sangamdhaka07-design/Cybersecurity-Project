@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>CyberShield - Security Solver</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>🛡 CyberShield Dashboard</h1>
+        <p>Interactive Cybersecurity Problem Solving Tool</p>
+    </header>
+
+    <div class="grid">
+
+        <!-- Password Checker -->
+        <div class="card">
+            <h2>🔐 Password Strength Checker</h2>
+            <input type="text" id="passwordInput" placeholder="Enter password"/>
+            <button onclick="checkPassword()">Check Strength</button>
+            <p id="passwordResult"></p>
+        </div>
+
+        <!-- Phishing Detector -->
+        <div class="card">
+            <h2>🎣 Phishing URL Detector</h2>
+            <input type="text" id="urlInput" placeholder="Enter URL"/>
+            <button onclick="checkURL()">Analyze URL</button>
+            <p id="urlResult"></p>
+        </div>
+
+        <!-- Encryption Tool -->
+        <div class="card">
+            <h2>🔒 Caesar Cipher Tool</h2>
+            <input type="text" id="textInput" placeholder="Enter text"/>
+            <input type="number" id="shiftInput" placeholder="Shift (e.g. 3)"/>
+            <button onclick="encryptText()">Encrypt</button>
+            <button onclick="decryptText()">Decrypt</button>
+            <p id="cipherResult"></p>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
